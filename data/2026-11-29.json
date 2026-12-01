@@ -4627,6 +4627,16 @@
     "minHeartRate": 63,
     "restingHeartRate": 67,
     "lastSevenDaysAvgRestingHeartRate": 66,
+    "heartRateValueDescriptors": [
+      {
+        "index": 0,
+        "key": "timestamp"
+      },
+      {
+        "index": 1,
+        "key": "heartrate"
+      }
+    ],
     "heartRateValues": [
       [
         1795878000000,
@@ -7484,16 +7494,6 @@
         1795964280000,
         87
       ]
-    ],
-    "heartRateValueDescriptors": [
-      {
-        "index": 0,
-        "key": "timestamp"
-      },
-      {
-        "index": 1,
-        "key": "heartrate"
-      }
     ]
   },
   "activities": [
@@ -7507,8 +7507,8 @@
         "typeKey": "cycling",
         "parentTypeId": 17,
         "isHidden": false,
-        "trimmable": true,
-        "restricted": false
+        "restricted": false,
+        "trimmable": true
       },
       "eventType": {
         "typeId": 9,
@@ -7632,15 +7632,15 @@
       "endTimeGMT": "2026-11-29 15:16:34",
       "qualifyingDive": false,
       "activityUUID": "8b847060-bb91-4291-a289-bc1621692231",
-      "favorite": false,
       "pr": false,
-      "purposeful": false,
-      "parent": false,
-      "decoDive": false,
-      "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
+      "decoDive": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "purposeful": false,
+      "manualActivity": false,
+      "parent": false
     }
   ]
 }
