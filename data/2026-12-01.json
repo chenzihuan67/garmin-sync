@@ -2,19 +2,19 @@
   "date": "2026-12-01",
   "stats": {
     "userProfileId": 139025814,
-    "totalKilocalories": 1387.0,
-    "activeKilocalories": 98.0,
-    "bmrKilocalories": 1289.0,
-    "wellnessKilocalories": 1387.0,
+    "totalKilocalories": 2869.0,
+    "activeKilocalories": 539.0,
+    "bmrKilocalories": 2330.0,
+    "wellnessKilocalories": 2869.0,
     "burnedKilocalories": null,
     "consumedKilocalories": null,
     "remainingKilocalories": null,
-    "totalSteps": 242,
+    "totalSteps": 3307,
     "netCalorieGoal": null,
-    "totalDistanceMeters": 183,
-    "wellnessDistanceMeters": 183,
-    "wellnessActiveKilocalories": 98.0,
-    "netRemainingKilocalories": 98.0,
+    "totalDistanceMeters": 2498,
+    "wellnessDistanceMeters": 2498,
+    "wellnessActiveKilocalories": 539.0,
+    "netRemainingKilocalories": 539.0,
     "userDailySummaryId": 139025814,
     "calendarDate": "2026-12-01",
     "rule": {
@@ -25,59 +25,59 @@
     "dailyStepGoal": 4200,
     "wellnessStartTimeGmt": "2026-11-30T15:00:00.0",
     "wellnessStartTimeLocal": "2026-12-01T00:00:00.0",
-    "wellnessEndTimeGmt": "2026-12-01T04:17:00.0",
-    "wellnessEndTimeLocal": "2026-12-01T13:17:00.0",
-    "durationInMilliseconds": 47820000,
+    "wellnessEndTimeGmt": "2026-12-01T15:00:00.0",
+    "wellnessEndTimeLocal": "2026-12-02T00:00:00.0",
+    "durationInMilliseconds": 86400000,
     "wellnessDescription": null,
-    "highlyActiveSeconds": 23,
-    "activeSeconds": 494,
-    "sedentarySeconds": 35363,
+    "highlyActiveSeconds": 202,
+    "activeSeconds": 3919,
+    "sedentarySeconds": 70339,
     "sleepingSeconds": 11940,
     "includesWellnessData": true,
     "includesActivityData": false,
     "includesCalorieConsumedData": false,
     "privacyProtected": false,
-    "moderateIntensityMinutes": 0,
+    "moderateIntensityMinutes": 21,
     "vigorousIntensityMinutes": 0,
-    "floorsAscendedInMeters": 0.0,
-    "floorsDescendedInMeters": 0.0,
-    "floorsAscended": 0.0,
-    "floorsDescended": 0.0,
+    "floorsAscendedInMeters": 50.373,
+    "floorsDescendedInMeters": 36.197,
+    "floorsAscended": 16.52657,
+    "floorsDescended": 11.87566,
     "intensityMinutesGoal": 150,
     "userFloorsAscendedGoal": 10,
     "minHeartRate": 63,
-    "maxHeartRate": 129,
+    "maxHeartRate": 132,
     "restingHeartRate": 69,
     "lastSevenDaysAvgRestingHeartRate": 66,
     "source": "GARMIN",
-    "averageStressLevel": 31,
+    "averageStressLevel": 43,
     "maxStressLevel": 96,
-    "stressDuration": 19980,
-    "restStressDuration": 25920,
-    "activityStressDuration": 1200,
-    "uncategorizedStressDuration": 720,
-    "totalStressDuration": 47820,
-    "lowStressDuration": 9900,
-    "mediumStressDuration": 8460,
-    "highStressDuration": 1620,
-    "stressPercentage": 41.78,
-    "restStressPercentage": 54.2,
-    "activityStressPercentage": 2.51,
-    "uncategorizedStressPercentage": 1.51,
-    "lowStressPercentage": 20.7,
-    "mediumStressPercentage": 17.69,
-    "highStressPercentage": 3.39,
-    "stressQualifier": "UNKNOWN",
-    "measurableAwakeDuration": 35400,
+    "stressDuration": 48540,
+    "restStressDuration": 26460,
+    "activityStressDuration": 7260,
+    "uncategorizedStressDuration": 4080,
+    "totalStressDuration": 86340,
+    "lowStressDuration": 16560,
+    "mediumStressDuration": 22260,
+    "highStressDuration": 9720,
+    "stressPercentage": 56.22,
+    "restStressPercentage": 30.65,
+    "activityStressPercentage": 8.41,
+    "uncategorizedStressPercentage": 4.73,
+    "lowStressPercentage": 19.18,
+    "mediumStressPercentage": 25.78,
+    "highStressPercentage": 11.26,
+    "stressQualifier": "STRESSFUL",
+    "measurableAwakeDuration": 70560,
     "measurableAsleepDuration": 11700,
-    "lastSyncTimestampGMT": "2026-12-01T04:17:40.976",
+    "lastSyncTimestampGMT": null,
     "minAvgHeartRate": 64,
-    "maxAvgHeartRate": 123,
-    "bodyBatteryChargedValue": 38,
-    "bodyBatteryDrainedValue": 0,
-    "bodyBatteryHighestValue": 43,
+    "maxAvgHeartRate": 131,
+    "bodyBatteryChargedValue": 42,
+    "bodyBatteryDrainedValue": 42,
+    "bodyBatteryHighestValue": 45,
     "bodyBatteryLowestValue": 5,
-    "bodyBatteryMostRecentValue": 43,
+    "bodyBatteryMostRecentValue": 5,
     "bodyBatteryDuringSleep": 18,
     "bodyBatteryAtWakeTime": 23,
     "bodyBatteryVersion": 3.0,
@@ -90,10 +90,16 @@
     "averageMonitoringEnvironmentAltitude": 12.0,
     "restingCaloriesFromActivity": null,
     "bodyBatteryDynamicFeedbackEvent": {
-      "eventTimestampGmt": "2026-12-01T04:05:54",
-      "bodyBatteryLevel": "LOW",
-      "feedbackShortType": "DAY_RECOVERING_AND_INACTIVE",
-      "feedbackLongType": "DAY_RECOVERING_AND_INACTIVE_AND_BB_LOW_MORNING_AND_NOW"
+      "eventTimestampGmt": "2026-12-01T14:04:17",
+      "bodyBatteryLevel": "VERY_LOW",
+      "feedbackShortType": "SLEEP_PREPARATION_BALANCED_AND_INACTIVE",
+      "feedbackLongType": "SLEEP_PREPARATION_BALANCED_AND_INACTIVE_AND_BB_LOW_MORNING_AND_NOW"
+    },
+    "endOfDayBodyBatteryDynamicFeedbackEvent": {
+      "eventTimestampGmt": "2026-12-01T14:46:44",
+      "bodyBatteryLevel": "VERY_LOW",
+      "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INACTIVE",
+      "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INACTIVE_AND_BB_LOW"
     },
     "bodyBatteryActivityEventList": [
       {
@@ -109,13 +115,41 @@
         "activityType": null,
         "activityId": null,
         "eventUpdateTimeGmt": "2026-12-01T00:06:16"
+      },
+      {
+        "eventType": "RECOVERY",
+        "eventStartTimeGmt": "2026-12-01T00:06:26",
+        "timezoneOffset": 32400000,
+        "durationInMilliseconds": 15060000,
+        "bodyBatteryImpact": 20,
+        "feedbackType": "RECOVERY_LONG_BODY_BATTERY_INCREASE",
+        "shortFeedback": "LONG_RESTFUL_PERIOD",
+        "deviceId": 3615577359,
+        "activityName": null,
+        "activityType": null,
+        "activityId": null,
+        "eventUpdateTimeGmt": "2026-12-01T05:06:23"
+      },
+      {
+        "eventType": "STRESS",
+        "eventStartTimeGmt": "2026-12-01T06:20:01",
+        "timezoneOffset": 32400000,
+        "durationInMilliseconds": 4860000,
+        "bodyBatteryImpact": -10,
+        "feedbackType": "STRESS",
+        "shortFeedback": "STRESSFUL_PERIOD",
+        "deviceId": 3615577359,
+        "activityName": null,
+        "activityType": null,
+        "activityId": null,
+        "eventUpdateTimeGmt": "2026-12-01T07:44:58"
       }
     ],
     "avgWakingRespirationValue": 17.0,
     "highestRespirationValue": 24.0,
     "lowestRespirationValue": 7.0,
-    "latestRespirationValue": 14.0,
-    "latestRespirationTimeGMT": "2026-12-01T04:17:00.0",
+    "latestRespirationValue": 22.0,
+    "latestRespirationTimeGMT": "2026-12-01T14:40:00.0",
     "respirationAlgorithmVersion": 200
   },
   "sleep": {
@@ -3493,36 +3527,36 @@
   "body_battery": [
     {
       "date": "2026-12-01",
-      "charged": 38,
-      "drained": 0,
+      "charged": 42,
+      "drained": 42,
       "startTimestampGMT": "2026-11-30T15:00:00.0",
-      "endTimestampGMT": "2026-12-01T04:17:00.0",
+      "endTimestampGMT": "2026-12-01T15:00:00.0",
       "startTimestampLocal": "2026-12-01T00:00:00.0",
-      "endTimestampLocal": "2026-12-01T13:17:00.0",
+      "endTimestampLocal": "2026-12-02T00:00:00.0",
       "bodyBatteryValuesArray": [
         [
           1796050800000,
           5
         ],
         [
-          1796050800000,
+          1796079420000,
+          6
+        ],
+        [
+          1796079600000,
+          7
+        ],
+        [
+          1796099040000,
+          45
+        ],
+        [
+          1796108400000,
+          37
+        ],
+        [
+          1796126400000,
           5
-        ],
-        [
-          1796066820000,
-          5
-        ],
-        [
-          1796082660000,
-          20
-        ],
-        [
-          1796082840000,
-          21
-        ],
-        [
-          1796098500000,
-          43
         ]
       ],
       "bodyBatteryValueDescriptorDTOList": [
@@ -3536,10 +3570,10 @@
         }
       ],
       "bodyBatteryDynamicFeedbackEvent": {
-        "eventTimestampGmt": "2026-12-01T04:05:54.0",
-        "bodyBatteryLevel": "LOW",
-        "feedbackShortType": "DAY_RECOVERING_AND_INACTIVE",
-        "feedbackLongType": "DAY_RECOVERING_AND_INACTIVE_AND_BB_LOW_MORNING_AND_NOW"
+        "eventTimestampGmt": "2026-12-01T14:04:17.0",
+        "bodyBatteryLevel": "VERY_LOW",
+        "feedbackShortType": "SLEEP_PREPARATION_BALANCED_AND_INACTIVE",
+        "feedbackLongType": "SLEEP_PREPARATION_BALANCED_AND_INACTIVE_AND_BB_LOW_MORNING_AND_NOW"
       },
       "bodyBatteryActivityEvent": [
         {
@@ -3550,18 +3584,42 @@
           "bodyBatteryImpact": 18,
           "feedbackType": "NONE",
           "shortFeedback": "NONE"
+        },
+        {
+          "eventType": "RECOVERY",
+          "eventStartTimeGmt": "2026-12-01T00:06:26.0",
+          "timezoneOffset": 32400000,
+          "durationInMilliseconds": 15060000,
+          "bodyBatteryImpact": 20,
+          "feedbackType": "RECOVERY_LONG_BODY_BATTERY_INCREASE",
+          "shortFeedback": "LONG_RESTFUL_PERIOD"
+        },
+        {
+          "eventType": "STRESS",
+          "eventStartTimeGmt": "2026-12-01T06:20:01.0",
+          "timezoneOffset": 32400000,
+          "durationInMilliseconds": 4860000,
+          "bodyBatteryImpact": -10,
+          "feedbackType": "STRESS",
+          "shortFeedback": "STRESSFUL_PERIOD"
         }
-      ]
+      ],
+      "endOfDayBodyBatteryDynamicFeedbackEvent": {
+        "eventTimestampGmt": "2026-12-01T14:46:44.0",
+        "bodyBatteryLevel": "VERY_LOW",
+        "feedbackShortType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INACTIVE",
+        "feedbackLongType": "SLEEP_TIME_PASSED_STRESSFUL_AND_INACTIVE_AND_BB_LOW"
+      }
     }
   ],
   "heart_rate": {
     "userProfilePK": 139025814,
     "calendarDate": "2026-12-01",
     "startTimestampGMT": "2026-11-30T15:00:00.0",
-    "endTimestampGMT": "2026-12-01T04:17:00.0",
+    "endTimestampGMT": "2026-12-01T15:00:00.0",
     "startTimestampLocal": "2026-12-01T00:00:00.0",
     "endTimestampLocal": "2026-12-02T00:00:00.0",
-    "maxHeartRate": 123,
+    "maxHeartRate": 131,
     "minHeartRate": 64,
     "restingHeartRate": 69,
     "lastSevenDaysAvgRestingHeartRate": 66,
@@ -5170,7 +5228,1283 @@
       ],
       [
         1796098560000,
-        73
+        76
+      ],
+      [
+        1796098680000,
+        80
+      ],
+      [
+        1796098800000,
+        80
+      ],
+      [
+        1796098920000,
+        83
+      ],
+      [
+        1796099040000,
+        81
+      ],
+      [
+        1796099160000,
+        81
+      ],
+      [
+        1796099280000,
+        80
+      ],
+      [
+        1796099400000,
+        81
+      ],
+      [
+        1796099520000,
+        79
+      ],
+      [
+        1796099640000,
+        87
+      ],
+      [
+        1796099760000,
+        84
+      ],
+      [
+        1796099880000,
+        82
+      ],
+      [
+        1796100000000,
+        84
+      ],
+      [
+        1796100120000,
+        82
+      ],
+      [
+        1796100240000,
+        82
+      ],
+      [
+        1796100360000,
+        81
+      ],
+      [
+        1796100480000,
+        81
+      ],
+      [
+        1796100600000,
+        82
+      ],
+      [
+        1796100720000,
+        79
+      ],
+      [
+        1796100840000,
+        78
+      ],
+      [
+        1796100960000,
+        81
+      ],
+      [
+        1796101080000,
+        84
+      ],
+      [
+        1796101200000,
+        80
+      ],
+      [
+        1796101320000,
+        78
+      ],
+      [
+        1796101440000,
+        82
+      ],
+      [
+        1796101560000,
+        78
+      ],
+      [
+        1796101680000,
+        79
+      ],
+      [
+        1796101800000,
+        81
+      ],
+      [
+        1796101920000,
+        82
+      ],
+      [
+        1796102040000,
+        78
+      ],
+      [
+        1796102160000,
+        77
+      ],
+      [
+        1796102280000,
+        77
+      ],
+      [
+        1796102400000,
+        76
+      ],
+      [
+        1796102520000,
+        77
+      ],
+      [
+        1796102640000,
+        78
+      ],
+      [
+        1796102760000,
+        78
+      ],
+      [
+        1796102880000,
+        85
+      ],
+      [
+        1796103000000,
+        79
+      ],
+      [
+        1796103120000,
+        77
+      ],
+      [
+        1796103240000,
+        80
+      ],
+      [
+        1796103360000,
+        80
+      ],
+      [
+        1796103480000,
+        80
+      ],
+      [
+        1796103600000,
+        80
+      ],
+      [
+        1796103720000,
+        80
+      ],
+      [
+        1796103840000,
+        81
+      ],
+      [
+        1796103960000,
+        80
+      ],
+      [
+        1796104080000,
+        81
+      ],
+      [
+        1796104200000,
+        78
+      ],
+      [
+        1796104320000,
+        80
+      ],
+      [
+        1796104440000,
+        81
+      ],
+      [
+        1796104560000,
+        77
+      ],
+      [
+        1796104680000,
+        78
+      ],
+      [
+        1796104800000,
+        81
+      ],
+      [
+        1796104920000,
+        80
+      ],
+      [
+        1796105040000,
+        102
+      ],
+      [
+        1796105160000,
+        89
+      ],
+      [
+        1796105280000,
+        87
+      ],
+      [
+        1796105400000,
+        92
+      ],
+      [
+        1796105520000,
+        95
+      ],
+      [
+        1796105640000,
+        97
+      ],
+      [
+        1796105760000,
+        97
+      ],
+      [
+        1796105880000,
+        101
+      ],
+      [
+        1796106000000,
+        99
+      ],
+      [
+        1796106120000,
+        99
+      ],
+      [
+        1796106240000,
+        89
+      ],
+      [
+        1796106360000,
+        93
+      ],
+      [
+        1796106480000,
+        92
+      ],
+      [
+        1796106600000,
+        94
+      ],
+      [
+        1796106720000,
+        99
+      ],
+      [
+        1796106840000,
+        95
+      ],
+      [
+        1796106960000,
+        96
+      ],
+      [
+        1796107080000,
+        100
+      ],
+      [
+        1796107200000,
+        100
+      ],
+      [
+        1796107320000,
+        102
+      ],
+      [
+        1796107440000,
+        95
+      ],
+      [
+        1796107560000,
+        96
+      ],
+      [
+        1796107680000,
+        98
+      ],
+      [
+        1796107800000,
+        94
+      ],
+      [
+        1796107920000,
+        94
+      ],
+      [
+        1796108040000,
+        97
+      ],
+      [
+        1796108160000,
+        95
+      ],
+      [
+        1796108280000,
+        99
+      ],
+      [
+        1796108400000,
+        95
+      ],
+      [
+        1796108520000,
+        97
+      ],
+      [
+        1796108640000,
+        107
+      ],
+      [
+        1796108760000,
+        98
+      ],
+      [
+        1796108880000,
+        98
+      ],
+      [
+        1796109000000,
+        98
+      ],
+      [
+        1796109120000,
+        108
+      ],
+      [
+        1796109240000,
+        103
+      ],
+      [
+        1796109360000,
+        101
+      ],
+      [
+        1796109480000,
+        101
+      ],
+      [
+        1796109600000,
+        101
+      ],
+      [
+        1796109720000,
+        99
+      ],
+      [
+        1796109840000,
+        99
+      ],
+      [
+        1796109960000,
+        98
+      ],
+      [
+        1796110080000,
+        102
+      ],
+      [
+        1796110200000,
+        107
+      ],
+      [
+        1796110320000,
+        107
+      ],
+      [
+        1796110440000,
+        106
+      ],
+      [
+        1796110560000,
+        112
+      ],
+      [
+        1796110680000,
+        110
+      ],
+      [
+        1796110800000,
+        122
+      ],
+      [
+        1796110920000,
+        128
+      ],
+      [
+        1796111040000,
+        122
+      ],
+      [
+        1796111160000,
+        113
+      ],
+      [
+        1796111280000,
+        114
+      ],
+      [
+        1796111400000,
+        112
+      ],
+      [
+        1796111520000,
+        110
+      ],
+      [
+        1796111640000,
+        117
+      ],
+      [
+        1796111760000,
+        120
+      ],
+      [
+        1796111880000,
+        117
+      ],
+      [
+        1796112000000,
+        117
+      ],
+      [
+        1796112120000,
+        112
+      ],
+      [
+        1796112240000,
+        123
+      ],
+      [
+        1796112360000,
+        117
+      ],
+      [
+        1796112480000,
+        112
+      ],
+      [
+        1796112600000,
+        118
+      ],
+      [
+        1796112720000,
+        111
+      ],
+      [
+        1796112840000,
+        null
+      ],
+      [
+        1796113200000,
+        86
+      ],
+      [
+        1796113320000,
+        99
+      ],
+      [
+        1796113440000,
+        118
+      ],
+      [
+        1796113560000,
+        128
+      ],
+      [
+        1796113680000,
+        122
+      ],
+      [
+        1796113800000,
+        117
+      ],
+      [
+        1796113920000,
+        129
+      ],
+      [
+        1796114040000,
+        131
+      ],
+      [
+        1796114160000,
+        126
+      ],
+      [
+        1796114280000,
+        129
+      ],
+      [
+        1796114400000,
+        124
+      ],
+      [
+        1796114520000,
+        110
+      ],
+      [
+        1796114640000,
+        103
+      ],
+      [
+        1796114760000,
+        103
+      ],
+      [
+        1796114880000,
+        104
+      ],
+      [
+        1796115000000,
+        107
+      ],
+      [
+        1796115120000,
+        108
+      ],
+      [
+        1796115240000,
+        104
+      ],
+      [
+        1796115360000,
+        103
+      ],
+      [
+        1796115480000,
+        104
+      ],
+      [
+        1796115600000,
+        100
+      ],
+      [
+        1796115720000,
+        98
+      ],
+      [
+        1796115840000,
+        99
+      ],
+      [
+        1796115960000,
+        97
+      ],
+      [
+        1796116080000,
+        98
+      ],
+      [
+        1796116200000,
+        100
+      ],
+      [
+        1796116320000,
+        103
+      ],
+      [
+        1796116440000,
+        125
+      ],
+      [
+        1796116560000,
+        101
+      ],
+      [
+        1796116680000,
+        113
+      ],
+      [
+        1796116800000,
+        115
+      ],
+      [
+        1796116920000,
+        109
+      ],
+      [
+        1796117040000,
+        115
+      ],
+      [
+        1796117160000,
+        101
+      ],
+      [
+        1796117280000,
+        99
+      ],
+      [
+        1796117400000,
+        103
+      ],
+      [
+        1796117520000,
+        98
+      ],
+      [
+        1796117640000,
+        96
+      ],
+      [
+        1796117760000,
+        100
+      ],
+      [
+        1796117880000,
+        101
+      ],
+      [
+        1796118000000,
+        105
+      ],
+      [
+        1796118120000,
+        101
+      ],
+      [
+        1796118240000,
+        99
+      ],
+      [
+        1796118360000,
+        104
+      ],
+      [
+        1796118480000,
+        99
+      ],
+      [
+        1796118600000,
+        95
+      ],
+      [
+        1796118720000,
+        97
+      ],
+      [
+        1796118840000,
+        108
+      ],
+      [
+        1796118960000,
+        119
+      ],
+      [
+        1796119080000,
+        99
+      ],
+      [
+        1796119200000,
+        95
+      ],
+      [
+        1796119320000,
+        94
+      ],
+      [
+        1796119440000,
+        98
+      ],
+      [
+        1796119560000,
+        96
+      ],
+      [
+        1796119680000,
+        95
+      ],
+      [
+        1796119800000,
+        96
+      ],
+      [
+        1796119920000,
+        98
+      ],
+      [
+        1796120040000,
+        104
+      ],
+      [
+        1796120160000,
+        97
+      ],
+      [
+        1796120280000,
+        92
+      ],
+      [
+        1796120400000,
+        96
+      ],
+      [
+        1796120520000,
+        99
+      ],
+      [
+        1796120640000,
+        99
+      ],
+      [
+        1796120760000,
+        98
+      ],
+      [
+        1796120880000,
+        97
+      ],
+      [
+        1796121000000,
+        95
+      ],
+      [
+        1796121120000,
+        95
+      ],
+      [
+        1796121240000,
+        96
+      ],
+      [
+        1796121360000,
+        102
+      ],
+      [
+        1796121480000,
+        101
+      ],
+      [
+        1796121600000,
+        93
+      ],
+      [
+        1796121720000,
+        95
+      ],
+      [
+        1796121840000,
+        94
+      ],
+      [
+        1796121960000,
+        94
+      ],
+      [
+        1796122080000,
+        93
+      ],
+      [
+        1796122200000,
+        97
+      ],
+      [
+        1796122320000,
+        94
+      ],
+      [
+        1796122440000,
+        94
+      ],
+      [
+        1796122560000,
+        95
+      ],
+      [
+        1796122680000,
+        93
+      ],
+      [
+        1796122800000,
+        93
+      ],
+      [
+        1796122920000,
+        96
+      ],
+      [
+        1796123040000,
+        96
+      ],
+      [
+        1796123160000,
+        95
+      ],
+      [
+        1796123280000,
+        92
+      ],
+      [
+        1796123400000,
+        94
+      ],
+      [
+        1796123520000,
+        93
+      ],
+      [
+        1796123640000,
+        93
+      ],
+      [
+        1796123760000,
+        93
+      ],
+      [
+        1796123880000,
+        92
+      ],
+      [
+        1796124000000,
+        95
+      ],
+      [
+        1796124120000,
+        94
+      ],
+      [
+        1796124240000,
+        90
+      ],
+      [
+        1796124360000,
+        96
+      ],
+      [
+        1796124480000,
+        90
+      ],
+      [
+        1796124600000,
+        89
+      ],
+      [
+        1796124720000,
+        91
+      ],
+      [
+        1796124840000,
+        107
+      ],
+      [
+        1796124960000,
+        101
+      ],
+      [
+        1796125080000,
+        96
+      ],
+      [
+        1796125200000,
+        93
+      ],
+      [
+        1796125320000,
+        93
+      ],
+      [
+        1796125440000,
+        91
+      ],
+      [
+        1796125560000,
+        88
+      ],
+      [
+        1796125680000,
+        89
+      ],
+      [
+        1796125800000,
+        90
+      ],
+      [
+        1796125920000,
+        89
+      ],
+      [
+        1796126040000,
+        85
+      ],
+      [
+        1796126160000,
+        87
+      ],
+      [
+        1796126280000,
+        86
+      ],
+      [
+        1796126400000,
+        85
+      ],
+      [
+        1796126520000,
+        88
+      ],
+      [
+        1796126640000,
+        86
+      ],
+      [
+        1796126760000,
+        86
+      ],
+      [
+        1796126880000,
+        88
+      ],
+      [
+        1796127000000,
+        85
+      ],
+      [
+        1796127120000,
+        88
+      ],
+      [
+        1796127240000,
+        86
+      ],
+      [
+        1796127360000,
+        85
+      ],
+      [
+        1796127480000,
+        84
+      ],
+      [
+        1796127600000,
+        90
+      ],
+      [
+        1796127720000,
+        87
+      ],
+      [
+        1796127840000,
+        96
+      ],
+      [
+        1796127960000,
+        85
+      ],
+      [
+        1796128080000,
+        88
+      ],
+      [
+        1796128200000,
+        86
+      ],
+      [
+        1796128320000,
+        89
+      ],
+      [
+        1796128440000,
+        91
+      ],
+      [
+        1796128560000,
+        94
+      ],
+      [
+        1796128680000,
+        84
+      ],
+      [
+        1796128800000,
+        89
+      ],
+      [
+        1796128920000,
+        87
+      ],
+      [
+        1796129040000,
+        86
+      ],
+      [
+        1796129160000,
+        87
+      ],
+      [
+        1796129280000,
+        88
+      ],
+      [
+        1796129400000,
+        85
+      ],
+      [
+        1796129520000,
+        83
+      ],
+      [
+        1796129640000,
+        85
+      ],
+      [
+        1796129760000,
+        82
+      ],
+      [
+        1796129880000,
+        83
+      ],
+      [
+        1796130000000,
+        88
+      ],
+      [
+        1796130120000,
+        89
+      ],
+      [
+        1796130240000,
+        91
+      ],
+      [
+        1796130360000,
+        91
+      ],
+      [
+        1796130480000,
+        95
+      ],
+      [
+        1796130600000,
+        95
+      ],
+      [
+        1796130720000,
+        92
+      ],
+      [
+        1796130840000,
+        91
+      ],
+      [
+        1796130960000,
+        92
+      ],
+      [
+        1796131080000,
+        87
+      ],
+      [
+        1796131200000,
+        87
+      ],
+      [
+        1796131320000,
+        89
+      ],
+      [
+        1796131440000,
+        88
+      ],
+      [
+        1796131560000,
+        87
+      ],
+      [
+        1796131680000,
+        87
+      ],
+      [
+        1796131800000,
+        88
+      ],
+      [
+        1796131920000,
+        90
+      ],
+      [
+        1796132040000,
+        90
+      ],
+      [
+        1796132160000,
+        86
+      ],
+      [
+        1796132280000,
+        88
+      ],
+      [
+        1796132400000,
+        88
+      ],
+      [
+        1796132520000,
+        86
+      ],
+      [
+        1796132640000,
+        84
+      ],
+      [
+        1796132760000,
+        86
+      ],
+      [
+        1796132880000,
+        84
+      ],
+      [
+        1796133000000,
+        86
+      ],
+      [
+        1796133120000,
+        88
+      ],
+      [
+        1796133240000,
+        86
+      ],
+      [
+        1796133360000,
+        85
+      ],
+      [
+        1796133480000,
+        94
+      ],
+      [
+        1796133600000,
+        99
+      ],
+      [
+        1796133720000,
+        93
+      ],
+      [
+        1796133840000,
+        106
+      ],
+      [
+        1796133960000,
+        113
+      ],
+      [
+        1796134080000,
+        98
+      ],
+      [
+        1796134200000,
+        98
+      ],
+      [
+        1796134320000,
+        91
+      ],
+      [
+        1796134440000,
+        89
+      ],
+      [
+        1796134560000,
+        87
+      ],
+      [
+        1796134680000,
+        86
+      ],
+      [
+        1796134800000,
+        85
+      ],
+      [
+        1796134920000,
+        85
+      ],
+      [
+        1796135040000,
+        85
+      ],
+      [
+        1796135160000,
+        86
+      ],
+      [
+        1796135280000,
+        86
+      ],
+      [
+        1796135400000,
+        89
+      ],
+      [
+        1796135520000,
+        87
+      ],
+      [
+        1796135640000,
+        88
+      ],
+      [
+        1796135760000,
+        88
+      ],
+      [
+        1796135880000,
+        86
+      ],
+      [
+        1796136000000,
+        87
+      ],
+      [
+        1796136120000,
+        103
+      ],
+      [
+        1796136240000,
+        123
+      ],
+      [
+        1796136360000,
+        128
+      ],
+      [
+        1796136480000,
+        127
+      ],
+      [
+        1796136600000,
+        123
+      ],
+      [
+        1796136720000,
+        130
+      ],
+      [
+        1796136840000,
+        130
+      ],
+      [
+        1796136960000,
+        126
+      ],
+      [
+        1796137080000,
+        121
       ]
     ]
   },
