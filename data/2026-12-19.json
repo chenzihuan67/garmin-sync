@@ -6171,6 +6171,16 @@
     "minHeartRate": 62,
     "restingHeartRate": 65,
     "lastSevenDaysAvgRestingHeartRate": 63,
+    "heartRateValueDescriptors": [
+      {
+        "index": 0,
+        "key": "timestamp"
+      },
+      {
+        "index": 1,
+        "key": "heartrate"
+      }
+    ],
     "heartRateValues": [
       [
         1797606000000,
@@ -9004,16 +9014,6 @@
         1797691680000,
         124
       ]
-    ],
-    "heartRateValueDescriptors": [
-      {
-        "index": 0,
-        "key": "timestamp"
-      },
-      {
-        "index": 1,
-        "key": "heartrate"
-      }
     ]
   },
   "activities": [
@@ -9028,8 +9028,8 @@
         "parentTypeId": 17,
         "isHidden": false,
         "usesConnectedGps": true,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -9152,15 +9152,15 @@
       "endTimeGMT": "2026-12-19 14:47:59",
       "qualifyingDive": false,
       "activityUUID": "bb0e175a-3213-43cd-bca6-5155138c4f89",
-      "purposeful": false,
-      "manualActivity": false,
-      "pr": false,
-      "favorite": false,
+      "autoCalcCalories": false,
       "elevationCorrected": false,
       "atpActivity": false,
-      "autoCalcCalories": false,
+      "favorite": false,
+      "pr": false,
       "decoDive": false,
-      "parent": false
+      "parent": false,
+      "purposeful": false,
+      "manualActivity": false
     }
   ]
 }
