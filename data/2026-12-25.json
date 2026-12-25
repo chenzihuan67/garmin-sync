@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-25",
+  "stats": {
+    "userProfileId": 139025814,
+    "totalKilocalories": 148.0,
+    "activeKilocalories": 22.0,
+    "bmrKilocalories": 126.0,
+    "wellnessKilocalories": 148.0,
+    "burnedKilocalories": null,
+    "consumedKilocalories": null,
+    "remainingKilocalories": null,
+    "totalSteps": 533,
+    "netCalorieGoal": null,
+    "totalDistanceMeters": 403,
+    "wellnessDistanceMeters": 403,
+    "wellnessActiveKilocalories": 22.0,
+    "netRemainingKilocalories": 22.0,
+    "userDailySummaryId": 139025814,
+    "calendarDate": "2026-12-25",
+    "rule": {
+      "typeId": 2,
+      "typeKey": "private"
+    },
+    "uuid": "4313f1fb527047cebf92041897c2b322",
+    "dailyStepGoal": 3730,
+    "wellnessStartTimeGmt": "2026-12-24T15:00:00.0",
+    "wellnessStartTimeLocal": "2026-12-25T00:00:00.0",
+    "wellnessEndTimeGmt": "2026-12-24T16:18:00.0",
+    "wellnessEndTimeLocal": "2026-12-25T01:18:00.0",
+    "durationInMilliseconds": 4680000,
+    "wellnessDescription": null,
+    "highlyActiveSeconds": 12,
+    "activeSeconds": 530,
+    "sedentarySeconds": 4138,
+    "sleepingSeconds": 0,
+    "includesWellnessData": true,
+    "includesActivityData": false,
+    "includesCalorieConsumedData": false,
+    "privacyProtected": false,
+    "moderateIntensityMinutes": 0,
+    "vigorousIntensityMinutes": 0,
+    "floorsAscendedInMeters": 0.0,
+    "floorsDescendedInMeters": 0.0,
+    "floorsAscended": 0.0,
+    "floorsDescended": 0.0,
+    "intensityMinutesGoal": 150,
+    "userFloorsAscendedGoal": 10,
+    "minHeartRate": 82,
+    "maxHeartRate": 116,
+    "restingHeartRate": 65,
+    "lastSevenDaysAvgRestingHeartRate": 61,
+    "source": "GARMIN",
+    "averageStressLevel": 75,
+    "maxStressLevel": 88,
+    "stressDuration": 3180,
+    "restStressDuration": null,
+    "activityStressDuration": 1020,
+    "uncategorizedStressDuration": 480,
+    "totalStressDuration": 4680,
+    "lowStressDuration": 120,
+    "mediumStressDuration": 1260,
+    "highStressDuration": 1800,
+    "stressPercentage": 67.95,
+    "restStressPercentage": 0.0,
+    "activityStressPercentage": 21.79,
+    "uncategorizedStressPercentage": 10.26,
+    "lowStressPercentage": 2.56,
+    "mediumStressPercentage": 26.92,
+    "highStressPercentage": 38.46,
+    "stressQualifier": "UNKNOWN",
+    "measurableAwakeDuration": 4200,
+    "measurableAsleepDuration": 0,
+    "lastSyncTimestampGMT": "2026-12-24T16:18:22.326",
+    "minAvgHeartRate": 84,
+    "maxAvgHeartRate": 116,
+    "bodyBatteryChargedValue": 0,
+    "bodyBatteryDrainedValue": 8,
+    "bodyBatteryHighestValue": 38,
+    "bodyBatteryLowestValue": 30,
+    "bodyBatteryMostRecentValue": 30,
+    "bodyBatteryDuringSleep": null,
+    "bodyBatteryAtWakeTime": null,
+    "bodyBatteryVersion": 3.0,
+    "abnormalHeartRateAlertsCount": null,
+    "averageSpo2": null,
+    "lowestSpo2": null,
+    "latestSpo2": null,
+    "latestSpo2ReadingTimeGmt": null,
+    "latestSpo2ReadingTimeLocal": null,
+    "averageMonitoringEnvironmentAltitude": 4.0,
+    "restingCaloriesFromActivity": null,
+    "avgWakingRespirationValue": 15.0,
+    "highestRespirationValue": 19.0,
+    "lowestRespirationValue": 10.0,
+    "latestRespirationValue": 11.0,
+    "latestRespirationTimeGMT": "2026-12-24T16:18:00.0",
+    "respirationAlgorithmVersion": 200
+  },
+  "sleep": {
+    "dailySleepDTO": {
+      "id": null,
+      "userProfilePK": 139025814,
+      "calendarDate": "2026-12-25",
+      "sleepTimeSeconds": null,
+      "napTimeSeconds": null,
+      "sleepWindowConfirmed": null,
+      "sleepWindowConfirmationType": null,
+      "sleepStartTimestampGMT": null,
+      "sleepEndTimestampGMT": null,
+      "sleepStartTimestampLocal": null,
+      "sleepEndTimestampLocal": null,
+      "autoSleepStartTimestampGMT": null,
+      "autoSleepEndTimestampGMT": null,
+      "sleepQualityTypePK": null,
+      "sleepResultTypePK": null,
+      "unmeasurableSleepSeconds": null,
+      "deepSleepSeconds": null,
+      "lightSleepSeconds": null,
+      "remSleepSeconds": null,
+      "awakeSleepSeconds": null,
+      "deviceRemCapable": false,
+      "retro": false,
+      "sleepNeed": {
+        "userProfilePk": 139025814,
+        "calendarDate": "2026-12-25",
+        "deviceId": 3615577359,
+        "timestampGmt": "2026-12-24T06:03:42",
+        "baseline": 480,
+        "actual": 520,
+        "feedback": "INCREASED",
+        "trainingFeedback": "NO_CHANGE",
+        "sleepHistoryAdjustment": "INCREASING",
+        "hrvAdjustment": "NO_CHANGE",
+        "napAdjustment": "NO_CHANGE",
+        "displayedForTheDay": true,
+        "preferredActivityTracker": true
+      },
+      "nextSleepNeed": {
+        "userProfilePk": 139025814,
+        "calendarDate": "2026-12-26",
+        "deviceId": 3615577359,
+        "timestampGmt": "2026-12-24T19:34:09",
+        "baseline": 480,
+        "actual": 480,
+        "feedback": "NO_CHANGE_NO_ADJUSTMENTS",
+        "trainingFeedback": "NO_CHANGE",
+        "sleepHistoryAdjustment": "NO_CHANGE",
+        "hrvAdjustment": "NO_DATA",
+        "napAdjustment": "NO_CHANGE",
+        "displayedForTheDay": false,
+        "preferredActivityTracker": true
+      }
+    },
+    "sleepMovement": null,
+    "remSleepData": null,
+    "sleepLevels": null
+  },
+  "body_battery": [
+    {
+      "date": "2026-12-25",
+      "charged": 0,
+      "drained": 8,
+      "startTimestampGMT": "2026-12-24T15:00:00.0",
+      "endTimestampGMT": "2026-12-24T16:18:00.0",
+      "startTimestampLocal": "2026-12-25T00:00:00.0",
+      "endTimestampLocal": "2026-12-25T01:18:00.0",
+      "bodyBatteryValuesArray": [
+        [
+          1798124400000,
+          37
+        ],
+        [
+          1798125840000,
+          35
+        ],
+        [
+          1798126020000,
+          35
+        ],
+        [
+          1798127460000,
+          32
+        ],
+        [
+          1798127640000,
+          32
+        ],
+        [
+          1798128540000,
+          30
+        ]
+      ],
+      "bodyBatteryValueDescriptorDTOList": [
+        {
+          "bodyBatteryValueDescriptorIndex": 0,
+          "bodyBatteryValueDescriptorKey": "timestamp"
+        },
+        {
+          "bodyBatteryValueDescriptorIndex": 1,
+          "bodyBatteryValueDescriptorKey": "bodyBatteryLevel"
+        }
+      ]
+    }
+  ],
+  "heart_rate": {
+    "userProfilePK": 139025814,
+    "calendarDate": "2026-12-25",
+    "startTimestampGMT": "2026-12-24T15:00:00.0",
+    "endTimestampGMT": "2026-12-24T16:18:00.0",
+    "startTimestampLocal": "2026-12-25T00:00:00.0",
+    "endTimestampLocal": "2026-12-26T00:00:00.0",
+    "maxHeartRate": 116,
+    "minHeartRate": 84,
+    "restingHeartRate": 65,
+    "lastSevenDaysAvgRestingHeartRate": 61,
+    "heartRateValueDescriptors": [
+      {
+        "index": 0,
+        "key": "timestamp"
+      },
+      {
+        "index": 1,
+        "key": "heartrate"
+      }
+    ],
+    "heartRateValues": [
+      [
+        1798124400000,
+        116
+      ],
+      [
+        1798124520000,
+        106
+      ],
+      [
+        1798124640000,
+        100
+      ],
+      [
+        1798124760000,
+        100
+      ],
+      [
+        1798124880000,
+        100
+      ],
+      [
+        1798125000000,
+        107
+      ],
+      [
+        1798125120000,
+        109
+      ],
+      [
+        1798125240000,
+        97
+      ],
+      [
+        1798125360000,
+        97
+      ],
+      [
+        1798125480000,
+        95
+      ],
+      [
+        1798125600000,
+        91
+      ],
+      [
+        1798125720000,
+        89
+      ],
+      [
+        1798125840000,
+        92
+      ],
+      [
+        1798125960000,
+        95
+      ],
+      [
+        1798126080000,
+        87
+      ],
+      [
+        1798126200000,
+        97
+      ],
+      [
+        1798126320000,
+        97
+      ],
+      [
+        1798126440000,
+        92
+      ],
+      [
+        1798126560000,
+        95
+      ],
+      [
+        1798126680000,
+        94
+      ],
+      [
+        1798126800000,
+        85
+      ],
+      [
+        1798126920000,
+        88
+      ],
+      [
+        1798127040000,
+        86
+      ],
+      [
+        1798127160000,
+        84
+      ],
+      [
+        1798127280000,
+        95
+      ],
+      [
+        1798127400000,
+        91
+      ],
+      [
+        1798127520000,
+        91
+      ],
+      [
+        1798127640000,
+        91
+      ],
+      [
+        1798127760000,
+        88
+      ],
+      [
+        1798127880000,
+        85
+      ],
+      [
+        1798128000000,
+        92
+      ],
+      [
+        1798128120000,
+        93
+      ],
+      [
+        1798128240000,
+        96
+      ],
+      [
+        1798128360000,
+        94
+      ],
+      [
+        1798128480000,
+        88
+      ],
+      [
+        1798128600000,
+        96
+      ],
+      [
+        1798128720000,
+        97
+      ],
+      [
+        1798128840000,
+        96
+      ],
+      [
+        1798128960000,
+        98
+      ]
+    ]
+  },
+  "activities": []
+}
